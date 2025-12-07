@@ -1,0 +1,12 @@
+# Analog Clock Detection Comparison - Python Dependencies
+# Python 3.7+ required
+
+# Computer Vision
+opencv-python>=4.5.0
+numpy>=1.19.0
+
+# Machine Learning
+torch>=1.9.0
+
+# System Monitoring
+psutil>=5.8.0
